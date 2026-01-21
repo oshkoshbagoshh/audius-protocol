@@ -1500,9 +1500,9 @@ binary-extensions@^2.0.0:
   integrity sha512-jDctJ/IVQbZoJykoeHbhXpOlNBqGNcwXJKJog42E5HDPUwQTSdjCHdihjj0DlnheQ7blbT6dHOafNAiS8ooQKA==
 
 binary-parser@^2.2.1:
-  version "2.2.1"
-  resolved "https://registry.npmjs.org/binary-parser/-/binary-parser-2.2.1.tgz"
-  integrity sha512-5ATpz/uPDgq5GgEDxTB4ouXCde7q2lqAQlSdBRQVl/AJnxmQmhIfyxJx+0MGu//D5rHQifkfGbWWlaysG0o9NA==
+  version "2.3.0"
+  resolved "https://registry.yarnpkg.com/binary-parser/-/binary-parser-2.3.0.tgz#b85b596700f8d25e4c0ec6332f3bb72f8afc897e"
+  integrity sha512-TXOlPrhvi+kZUv3vA1qZ+MBdqZdihF8gWw7j/MRINiJqXH652GtLSqFTHNPjG8kHbiMQSCATG9oat9ao6aA8dA==
 
 bindings@^1.3.0, bindings@^1.5.0:
   version "1.5.0"
