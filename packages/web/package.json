@@ -183,7 +183,7 @@
     "redux-sentry-middleware": "0.1.8",
     "redux-thunk": "2.4.2",
     "reselect": "4.0.0",
-    "semver": "6.3.0",
+    "semver": "6.3.1",
     "tar": "6.1.11",
     "toucan-js": "3.3.1",
     "type-fest": "4.26.1",
