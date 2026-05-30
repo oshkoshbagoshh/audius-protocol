@@ -41,7 +41,7 @@
     "babel-register": "6.26.0",
     "bignumber.js": "8.0.1",
     "ganache": "7.7.2",
-    "patch-package": "6.5.1",
+    "patch-package": "8.0.1",
     "solidity-coverage": "0.7.22",
     "truffle-plugin-verify": "0.5.33",
     "eslint": "8.36.0",
