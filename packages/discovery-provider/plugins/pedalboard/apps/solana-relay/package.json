@@ -18,7 +18,7 @@
     "@pedalboard/logger": "*",
     "@pedalboard/storage": "*",
     "@solana/web3.js": "1.98.0",
-    "axios": "1.6.8",
+    "axios": "1.16.0",
     "body-parser": "1.19.0",
     "borsh": "0.3.1",
     "bs58": "4.0.1",
@@ -35,7 +35,7 @@
     "pino": "8.16.1",
     "request-ip": "3.3.0",
     "secp256k1": "5.0.0",
-    "uuid": "8.3.2",
+    "uuid": "14.0.0",
     "web3-eth-accounts": "4.1.2",
     "web3-utils": "4.2.3"
   },
