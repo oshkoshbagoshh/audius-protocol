@@ -29,6 +29,6 @@
   "homepage": "https://github.com/AudiusProject/audius-protocol/tree/main/packages/fixed-decimal",
   "devDependencies": {
     "eslint": "8.56.0",
-    "vitest": "0.34.6"
+    "vitest": "4.1.0"
   }
 }
