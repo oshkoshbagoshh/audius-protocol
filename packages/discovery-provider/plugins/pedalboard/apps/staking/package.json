@@ -41,6 +41,6 @@
     "tsconfig": "*",
     "tsx": "4.19.2",
     "typescript": "5.0.4",
-    "vitest": "0.34.6"
+    "vitest": "3.2.6"
   }
 }
