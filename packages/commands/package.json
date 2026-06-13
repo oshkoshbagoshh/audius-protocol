@@ -28,7 +28,7 @@
     "bn.js": "^5.2.1",
     "chalk": "^5.0.1",
     "commander": "^9.4.0",
-    "esbuild": "^0.24.0"
+    "esbuild": "^0.28.1"
   },
   "devDependencies": {
     "bats": "^1.8.2",
