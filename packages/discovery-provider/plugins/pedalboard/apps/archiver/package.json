@@ -33,13 +33,13 @@
     "@types/express": "4.17.12",
     "@types/node": "18.19.79",
     "@types/node-fetch": "2.6.4",
-    "esbuild": "0.14.38",
+    "esbuild": "0.28.1",
     "esbuild-register": "3.3.2",
     "eslint": "8.56.0",
     "eslint-config-custom-server": "*",
     "ts-node": "10.9.2",
     "tsconfig": "*",
     "typescript": "5.4.5",
-    "vitest": "0.34.6"
+    "vitest": "3.2.6"
   }
 }

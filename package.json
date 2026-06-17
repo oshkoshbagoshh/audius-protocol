@@ -105,7 +105,7 @@
   },
   "dependencies": {
     "@audius/hedgehog": "3.0.0-alpha.1",
-    "@babel/core": "7.23.7",
+    "@babel/core": "7.29.6",
     "@babel/compat-data": "7.27.1",
     "@babel/generator": "7.27.1",
     "@babel/helper-compilation-targets": "7.27.1",
