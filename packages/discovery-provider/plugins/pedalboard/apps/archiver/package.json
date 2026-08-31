@@ -40,6 +40,6 @@
     "ts-node": "10.9.2",
     "tsconfig": "*",
     "typescript": "5.4.5",
-    "vitest": "0.34.6"
+    "vitest": "4.1.0"
   }
 }
